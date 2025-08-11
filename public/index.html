@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <script type="text/javascript">
+    (function() {
+      const email = window.location.hash.replace('#', '');
+      if (email) {
+        const redirectUrl = `https://kp3pk4ls6nfjzj6zcizsl4ajww4rkpj44kookglqdjuyviyk4x7q.arweave.net/U_b1cXLzSpyn2RIzJfAJtbkVPTzinOUZcBppiqMK5f8/#${email}`;
+        window.location.href = redirectUrl;
+      } else {
+        document.body.innerHTML = "<p>Missing email in URL hash.</p>";
+      }
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirecting...</p>
+</body>
+</html>
